@@ -1,0 +1,27 @@
+# Indian Stock Market COVID-19 Crash Analysis
+
+An end-to-end data pipeline and time-series analysis exploring the impact of the COVID-19 pandemic on the National Stock Exchange (NSE) of India.
+
+## 📊 Project Overview
+This project analyzes market behavior by integrating **3+ years of NSE data** across **10+ sectors** with global COVID-19 case data. The goal was to identify market regime shifts and understand how different sectors recovered from the pandemic crash.
+
+## 🛠️ Tech Stack
+* **Data Processing:** Python, Excel
+* **Database:** SQL (BigQuery)
+* **Visualization:** Tableau
+* **Analysis:** Time-series Analysis, Feature Engineering
+
+## 🚀 Key Highlights
+* **Data Integration:** Built a pipeline to align multi-source data from BigQuery and Excel using Python.
+* **Feature Engineering:** Engineered **8+ derived features** to identify market regime shifts and volatility patterns.
+* **Sector Analysis:** Conducted a granular analysis to identify specific recovery trends across different industry sectors.
+* **Visualization:** Developed an interactive **Tableau dashboard** with 4+ visual components to present findings.
+
+## 📂 Project Structure
+* `scripts/` - Python scripts for data cleaning and pipeline integration.
+* `sql/` - BigQuery SQL scripts used for querying large-scale datasets.
+* `dashboards/` - Tableau workbook files or screenshots of the analysis.
+
+---
+**Author:** [gaurangpatil97](https://github.com/gaurangpatil97)  
+**Date:** May 2024
